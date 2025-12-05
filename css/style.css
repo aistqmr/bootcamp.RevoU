@@ -1,0 +1,229 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #333;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+
+.navbar ul li a:hover {
+    background-color: #555;
+    border-radius: 4px;
+}
+
+/* Section Styling Umum */
+section {
+    padding: 50px 5%;
+    min-height: 80vh; /* Agar konten terlihat */
+}
+
+/* Home Section */
+.hero {
+    text-align: center;
+    background-color: #fff;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.banner-placeholder {
+    width: 100%;
+    height: 350px;
+    background-color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+/* Headquarter Section */
+.headquarter {
+    text-align: center;
+    background-color: #e2e2e2;
+}
+
+.headquarter h2 {
+    margin-bottom: 30px;
+}
+
+.locations {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.location-item {
+    width: 150px;
+    height: 150px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Profile Section */
+.profile-page {
+    background-color: #f9f9f9;
+}
+
+.photo-banner {
+    width: 100%;
+    height: 200px;
+    background-color: #a0a0a0;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.5em;
+}
+
+.about-company, .vision-mission {
+    margin-bottom: 40px;
+}
+
+
+/* Contact Form Section */
+.contact-form {
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.form-container {
+    display: flex;
+    gap: 50px;
+    margin-top: 30px;
+    flex-wrap: wrap; /* Untuk responsive */
+}
+
+#inquiryForm {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#inquiryForm label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#inquiryForm input[type="text"],
+#inquiryForm input[type="date"],
+#inquiryForm input[type="email"],
+#inquiryForm input[type="tel"],
+#inquiryForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.radio-group {
+    margin-top: 5px;
+}
+
+.radio-group label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 20px;
+}
+
+#inquiryForm button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background-color 0.3s;
+}
+
+#inquiryForm button:hover {
+    background-color: #555;
+}
+
+.output-data {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+    background-color: #eef;
+    border: 1px solid #bbc;
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    /* Navbar stack */
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .navbar ul li a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    /* Headquarter stack */
+    .locations {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* Contact form stack */
+    .form-container {
+        flex-direction: column;
+    }
+}

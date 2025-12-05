@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website - Company Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="#" class="logo">My Website</a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Our Profile</a></li> 
+                <li><a href="#contact">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Hi <span id="user-name">Hartl</span>, Welcome To Website</h1>
+        <p>A simple website latihan pertama</p>
+        <div class="banner-placeholder">1500x378 (Image Banner)</div>
+    </section>
+
+    <section class="headquarter">
+        <h2>Our Headquarter</h2>
+        <div class="locations">
+            <div class="location-item">Jakarta</div>
+            <div class="location-item">Bandung</div>
+            <div class="location-item">Surabaya</div>
+        </div>
+    </section>
+
+    <section id="profile" class="profile-page">
+        <h2>Our Profile</h2>
+        <div class="photo-banner">Company Photo Banner</div>
+        <div class="about-company">
+            <h3>About the Company</h3>
+            <p>Tulis deskripsi perusahaan Anda di sini...</p>
+        </div>
+        <div class="vision-mission">
+            <h3>Vision & Mission</h3>
+            <p>Visi: Menciptakan solusi digital terbaik.</p>
+            <p>Misi: Memberikan layanan berkualitas tinggi...</p>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact-form">
+        <h2>Message Us</h2>
+        <div class="form-container">
+            <form id="inquiryForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="Name" required>
+
+                <label for="tanggal-lahir">Tanggal Lahir:</label>
+                <input type="date" id="tanggal-lahir" name="Tanggal Lahir" required>
+
+                <label>Jenis Kelamin:</label>
+                <div class="radio-group">
+                    <input type="radio" id="laki" name="Jenis Kelamin" value="Laki-Laki" required>
+                    <label for="laki">Laki-Laki</label>
+                    <input type="radio" id="perempuan" name="Jenis Kelamin" value="Perempuan">
+                    <label for="perempuan">Perempuan</label>
+                </div>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="Email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="Phone Number" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="Message" rows="4" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <div id="output-data" class="output-data">
+                <h3>Current Data (From Validation)</h3>
+                <p>Data yang di-submit akan muncul di sini.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
